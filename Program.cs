@@ -75,10 +75,18 @@ var app = builder.Build();
 // 3. Kích hoạt Middleware (Phải đúng thứ tự này)
 app.UseSwagger();
 app.UseSwaggerUI();
+
+// Redirect root to Swagger
+app.MapGet("/", context =>
+{
+    context.Response.Redirect("/swagger/index.html", permanent: false);
+    return Task.CompletedTask;
+});
+
+// Phải đặt UseCors trước HTTPS redirect để OPTIONS preflight không bị redirect
+app.UseCors("AllowAll");
 app.UseHttpsRedirection();
 app.UseStaticFiles(); // Cho phép truy cập ảnh trong thư mục wwwroot
-// Phải đặt UseCors TRƯỚC Authentication/Authorization
-app.UseCors("AllowAll");
 app.UseAuthentication(); // Xác thực trước
 app.UseAuthorization();  // Phân quyền sau
 app.MapControllers();

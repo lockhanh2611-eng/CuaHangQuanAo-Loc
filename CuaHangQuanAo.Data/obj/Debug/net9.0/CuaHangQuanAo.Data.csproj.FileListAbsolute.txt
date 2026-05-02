@@ -1,0 +1,15 @@
+C:\Users\nguye\OneDrive\Máy tính\Chanshop BE\CuaHangQuanAo.Data\bin\Debug\net9.0\CuaHangQuanAo.Data.deps.json
+C:\Users\nguye\OneDrive\Máy tính\Chanshop BE\CuaHangQuanAo.Data\bin\Debug\net9.0\CuaHangQuanAo.Data.runtimeconfig.json
+C:\Users\nguye\OneDrive\Máy tính\Chanshop BE\CuaHangQuanAo.Data\bin\Debug\net9.0\CuaHangQuanAo.Data.dll
+C:\Users\nguye\OneDrive\Máy tính\Chanshop BE\CuaHangQuanAo.Data\bin\Debug\net9.0\CuaHangQuanAo.Data.pdb
+C:\Users\nguye\OneDrive\Máy tính\Chanshop BE\CuaHangQuanAo.Data\obj\Debug\net9.0\CuaHangQuanAo.Data.csproj.AssemblyReference.cache
+C:\Users\nguye\OneDrive\Máy tính\Chanshop BE\CuaHangQuanAo.Data\obj\Debug\net9.0\CuaHangQuanAo.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nguye\OneDrive\Máy tính\Chanshop BE\CuaHangQuanAo.Data\obj\Debug\net9.0\CuaHangQuanAo.Data.AssemblyInfoInputs.cache
+C:\Users\nguye\OneDrive\Máy tính\Chanshop BE\CuaHangQuanAo.Data\obj\Debug\net9.0\CuaHangQuanAo.Data.AssemblyInfo.cs
+C:\Users\nguye\OneDrive\Máy tính\Chanshop BE\CuaHangQuanAo.Data\obj\Debug\net9.0\CuaHangQuanAo.Data.csproj.CoreCompileInputs.cache
+C:\Users\nguye\OneDrive\Máy tính\Chanshop BE\CuaHangQuanAo.Data\obj\Debug\net9.0\CuaHangQuanAo.Data.sourcelink.json
+C:\Users\nguye\OneDrive\Máy tính\Chanshop BE\CuaHangQuanAo.Data\obj\Debug\net9.0\CuaHangQuanAo.Data.dll
+C:\Users\nguye\OneDrive\Máy tính\Chanshop BE\CuaHangQuanAo.Data\obj\Debug\net9.0\refint\CuaHangQuanAo.Data.dll
+C:\Users\nguye\OneDrive\Máy tính\Chanshop BE\CuaHangQuanAo.Data\obj\Debug\net9.0\CuaHangQuanAo.Data.pdb
+C:\Users\nguye\OneDrive\Máy tính\Chanshop BE\CuaHangQuanAo.Data\obj\Debug\net9.0\CuaHangQuanAo.Data.genruntimeconfig.cache
+C:\Users\nguye\OneDrive\Máy tính\Chanshop BE\CuaHangQuanAo.Data\obj\Debug\net9.0\ref\CuaHangQuanAo.Data.dll
