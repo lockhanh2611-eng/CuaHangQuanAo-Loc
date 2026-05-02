@@ -13,3 +13,18 @@ C:\Users\nguye\OneDrive\Máy tính\Chanshop BE\CuaHangQuanAo.Data\obj\Debug\net9
 C:\Users\nguye\OneDrive\Máy tính\Chanshop BE\CuaHangQuanAo.Data\obj\Debug\net9.0\CuaHangQuanAo.Data.pdb
 C:\Users\nguye\OneDrive\Máy tính\Chanshop BE\CuaHangQuanAo.Data\obj\Debug\net9.0\CuaHangQuanAo.Data.genruntimeconfig.cache
 C:\Users\nguye\OneDrive\Máy tính\Chanshop BE\CuaHangQuanAo.Data\obj\Debug\net9.0\ref\CuaHangQuanAo.Data.dll
+D:\qwe\CuaHangQuanAo.Data\bin\Debug\net9.0\CuaHangQuanAo.Data.deps.json
+D:\qwe\CuaHangQuanAo.Data\bin\Debug\net9.0\CuaHangQuanAo.Data.runtimeconfig.json
+D:\qwe\CuaHangQuanAo.Data\bin\Debug\net9.0\CuaHangQuanAo.Data.dll
+D:\qwe\CuaHangQuanAo.Data\bin\Debug\net9.0\CuaHangQuanAo.Data.pdb
+D:\qwe\CuaHangQuanAo.Data\obj\Debug\net9.0\CuaHangQuanAo.Data.csproj.AssemblyReference.cache
+D:\qwe\CuaHangQuanAo.Data\obj\Debug\net9.0\CuaHangQuanAo.Data.GeneratedMSBuildEditorConfig.editorconfig
+D:\qwe\CuaHangQuanAo.Data\obj\Debug\net9.0\CuaHangQuanAo.Data.AssemblyInfoInputs.cache
+D:\qwe\CuaHangQuanAo.Data\obj\Debug\net9.0\CuaHangQuanAo.Data.AssemblyInfo.cs
+D:\qwe\CuaHangQuanAo.Data\obj\Debug\net9.0\CuaHangQuanAo.Data.csproj.CoreCompileInputs.cache
+D:\qwe\CuaHangQuanAo.Data\obj\Debug\net9.0\CuaHangQuanAo.Data.sourcelink.json
+D:\qwe\CuaHangQuanAo.Data\obj\Debug\net9.0\CuaHangQuanAo.Data.dll
+D:\qwe\CuaHangQuanAo.Data\obj\Debug\net9.0\refint\CuaHangQuanAo.Data.dll
+D:\qwe\CuaHangQuanAo.Data\obj\Debug\net9.0\CuaHangQuanAo.Data.pdb
+D:\qwe\CuaHangQuanAo.Data\obj\Debug\net9.0\CuaHangQuanAo.Data.genruntimeconfig.cache
+D:\qwe\CuaHangQuanAo.Data\obj\Debug\net9.0\ref\CuaHangQuanAo.Data.dll
